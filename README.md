@@ -4,7 +4,7 @@
 🌐 Exploring Applied ML, LLMs, Sustainable Tech and Full-Stack Dev
 💞️ I’m looking to collaborate on quantum computing and Machine Learning companies for internship and job
 🏆 Hackathon Enthusiast | OSS Contributor | Design + Data Curious  
-📧 Reach me: lmkantha@gmail.com | 🌍 Portfolio: [Coming Soon]
+📧 Reach me: lmkantha@gmail.com | 🌍 Portfolio: moryakantha.pages.dev
 
 ## 🔗 Connect with Me:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discordapp.com/users/940987760938975232)
